@@ -214,5 +214,3 @@ python train.py
 ```
 
 The web server hot-reloads the model on the next request.
-
-
